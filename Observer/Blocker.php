@@ -74,10 +74,6 @@ class Blocker implements ObserverInterface
 			return $this;
 		}
 
-		if ($this->request->isAjax()) {
-			return $this;
-		}
-
 		$ipAddress = $this->helper->getClientIp();
 
 		if ($this->isIpWhitelisted($ipAddress)) {
